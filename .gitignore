@@ -1,0 +1,6 @@
+*.exe
+*.o
+*.obj
+*.mod
+five_value_statistics
+*.log
