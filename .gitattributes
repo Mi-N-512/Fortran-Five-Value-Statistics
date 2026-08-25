@@ -1,3 +1,2 @@
-*.f linguist-language=Fortran
+*.f linguist-detectable=true linguist-language=Fortran
 README.md linguist-documentation
-
